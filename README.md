@@ -62,22 +62,21 @@ Use the EMI calculator for payment planning
 
 Book a test drive easily from the car page
 
-
 👨‍💻 Author
 
-Harsh Pandey
-GitHub: https://github.com/Harshhhp
+Vipul Mishra
 
-LinkedIn: https://www.linkedin.com/in/harsh-pandey
+GitHub: https://github.com/VipulMishra-debug
 
+LinkedIn: https://www.linkedin.com/in/vipul-mishra-167866327
 
 📌 Issues / Contributing
 
 Found a bug or want to contribute? Feel free to open an issue or submit a pull request!
 
-🐛 Open Issues : https://github.com/Harshhhp/GearVana/issues
+🐛 Open Issues : https://github.com/VipulMishra-debug/Gearvana/issues
 
-📬 Contribute Here : https://github.com/Harshhhp/GearVana/pulls
+📬 Contribute Here : https://github.com/VipulMishra-debug/Gearvana/pulls
 
 
 
